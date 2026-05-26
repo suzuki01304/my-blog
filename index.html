@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suzuki 的博客 · 记录生活与思考</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== 顶部进度条 ===== -->
+<div id="top-progress"></div>
+
+<!-- ===== 导航栏 ===== -->
+<nav class="navbar">
+    <div class="logo">📝 Suzuki's Blog</div>
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">主页</a></li>
+        <li><a href="diary/index.html">日记</a></li>
+        <li><a href="devices/index.html">设备清单</a></li>
+        <li><a href="#">归档</a></li>
+        <li><a href="#">友链</a></li>
+    </ul>
+    <div class="search-box">
+        <input type="text" placeholder="搜索文章..." id="search-input">
+    </div>
+</nav>
+
+<!-- ===== 主布局 ===== -->
+<div class="container">
+
+    <!-- ====== 左侧栏 ====== -->
+    <aside class="sidebar-left">
+        <!-- 个人信息卡片 -->
+        <div class="card profile-card">
+            <img src="https://api.dicebear.com/7.x/thumbs/svg?seed=suzuki" alt="avatar" class="avatar">
+            <div class="name">Suzuki</div>
+            <div class="bio">Hello, I'm Suzuki. 🎯</div>
+            <div class="bio">记录技术 · 分享生活</div>
+            <div class="social-links">
+                <a href="https://github.com/suzuki01304" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:suzuki02@muziai.xyz" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="#" title="RSS"><i class="fas fa-rss"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- 欢迎来访 -->
+        <div class="card" style="text-align:center;">
+            <div style="font-size:13px;color:var(--text-light);">
+                👋 欢迎来访！<br>
+                <span id="visitor-count" style="font-weight:600;color:var(--accent);">1,337</span> 位访客
+            </div>
+        </div>
+
+        <!-- 音乐播放器 -->
+        <div class="card music-player">
+            <div class="widget-title">🎵 正在播放</div>
+            <img src="https://picsum.photos/160/160?random=1" alt="album" class="album-art">
+            <div class="song-name">最初的记忆</div>
+            <div class="song-artist">徐佳莹</div>
+            <div class="controls">
+                <button><i class="fas fa-step-backward"></i></button>
+                <button style="background:var(--accent);color:#fff;"><i class="fas fa-play"></i></button>
+                <button><i class="fas fa-step-forward"></i></button>
+            </div>
+        </div>
+
+        <!-- 分类 -->
+        <div class="card">
+            <div class="widget-title">📂 分类</div>
+            <div class="tag-list">
+                <a href="#" class="tag">技术 (12)</a>
+                <a href="#" class="tag">生活 (8)</a>
+                <a href="#" class="tag">日记 (15)</a>
+                <a href="#" class="tag">阅读 (5)</a>
+                <a href="#" class="tag">旅行 (3)</a>
+                <a href="#" class="tag">数码 (7)</a>
+            </div>
+        </div>
+
+        <!-- 标签 -->
+        <div class="card">
+            <div class="widget-title">🏷️ 标签</div>
+            <div class="tag-list">
+                <a href="#" class="tag">JavaScript</a>
+                <a href="#" class="tag">Python</a>
+                <a href="#" class="tag">Cloudflare</a>
+                <a href="#" class="tag">博客</a>
+                <a href="#" class="tag">Vue</a>
+                <a href="#" class="tag">Docker</a>
+                <a href="#" class="tag">Git</a>
+                <a href="#" class="tag">AI</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ====== 中间内容 ====== -->
+    <main class="content-area">
+        <!-- 文章 1 -->
+        <article class="post-card">
+            <div class="post-meta">
+                <span>📅 2026-05-26</span>
+                <span> · </span>
+                <span>📂 技术</span>
+            </div>
+            <h2 class="post-title">用 Cloudflare Pages 搭建个人博客</h2>
+            <div class="post-excerpt">
+                零成本搭建个人博客的完整指南。Cloudflare Pages 提供无限的带宽和免费的 SSL，配合 GitHub 自动部署……
+            </div>
+            <div class="post-footer">
+                <div class="post-tags">
+                    <span class="tag">Cloudflare</span>
+                    <span class="tag">博客</span>
+                    <span class="tag">教程</span>
+                </div>
+                <span style="font-size:13px;color:var(--text-light);">阅读全文 →</span>
+            </div>
+        </article>
+
+        <!-- 文章 2 -->
+        <article class="post-card">
+            <div class="post-meta">
+                <span>📅 2026-05-24</span>
+                <span> · </span>
+                <span>📂 生活</span>
+            </div>
+            <h2 class="post-title">年轻的时候，是旅游重要还是攒钱重要？</h2>
+            <div class="post-excerpt">
+                这是一个永恒的话题。有人说"读万卷书不如行万里路"，有人说"手里有粮心里不慌"。谈谈我的看法……
+            </div>
+            <div class="post-footer">
+                <div class="post-tags">
+                    <span class="tag">生活</span>
+                    <span class="tag">思考</span>
+                </div>
+                <span style="font-size:13px;color:var(--text-light);">阅读全文 →</span>
+            </div>
+        </article>
+
+        <!-- 文章 3 -->
+        <article class="post-card">
+            <div class="post-meta">
+                <span>📅 2026-05-20</span>
+                <span> · </span>
+                <span>📂 技术</span>
+            </div>
+            <h2 class="post-title">我的 AI 助手工具箱：从 API 到落地</h2>
+            <div class="post-excerpt">
+                分享我日常使用的 AI 工具链，包括如何配置大模型 API、搭建私有知识库、以及自动化工作流的实践心得……
+            </div>
+            <div class="post-footer">
+                <div class="post-tags">
+                    <span class="tag">AI</span>
+                    <span class="tag">工具</span>
+                    <span class="tag">自动化</span>
+                </div>
+                <span style="font-size:13px;color:var(--text-light);">阅读全文 →</span>
+            </div>
+        </article>
+
+        <!-- 装饰小动物 -->
+        <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:20px;padding:16px;background:var(--card-bg);border-radius:var(--radius);box-shadow:var(--shadow);">
+            <span style="font-size:24px;">🐸</span>
+            <span style="font-size:24px;">🐯</span>
+            <span style="font-size:24px;">🐶</span>
+            <span style="font-size:24px;">🐱</span>
+            <span style="font-size:24px;">🐰</span>
+            <span style="font-size:24px;">🦊</span>
+            <span style="font-size:24px;">🐻</span>
+            <span style="font-size:24px;">🐼</span>
+            <span style="font-size:24px;">🐨</span>
+        </div>
+    </main>
+
+    <!-- ====== 右侧栏 ====== -->
+    <aside class="sidebar-right">
+        <!-- 站点统计 -->
+        <div class="card">
+            <div class="widget-title">📊 站点统计</div>
+            <div class="stat-item"><span class="label">总字数</span><span class="value">86,421</span></div>
+            <div class="stat-item"><span class="label">文章数</span><span class="value">35</span></div>
+            <div class="stat-item"><span class="label">标签数</span><span class="value">28</span></div>
+            <div class="stat-item"><span class="label">运行时长</span><span class="value" id="run-time">计算中...</span></div>
+            <div class="stat-item"><span class="label">最后活动</span><span class="value">刚刚</span></div>
+        </div>
+
+        <!-- 日历 -->
+        <div class="card calendar">
+            <div class="month" id="calendar-month"></div>
+            <table>
+                <thead><tr><th>日</th><th>一</th><th>二</th><th>三</th><th>四</th><th>五</th><th>六</th></tr></thead>
+                <tbody id="calendar-body"></tbody>
+            </table>
+        </div>
+
+        <!-- 进度条 -->
+        <div class="card">
+            <div class="widget-title">📈 进度</div>
+            <div class="progress-item">
+                <div class="p-label"><span>年度</span><span id="year-label">0%</span></div>
+                <div class="p-bar"><div class="p-fill" id="year-progress" style="width:0%"></div></div>
+            </div>
+            <div class="progress-item">
+                <div class="p-label"><span>本月</span><span id="month-label">0%</span></div>
+                <div class="p-bar"><div class="p-fill" id="month-progress" style="width:0%"></div></div>
+            </div>
+            <div class="progress-item">
+                <div class="p-label"><span>本周</span><span id="week-label">0%</span></div>
+                <div class="p-bar"><div class="p-fill" id="week-progress" style="width:0%"></div></div>
+            </div>
+        </div>
+
+        <!-- 倒计时 -->
+        <div class="card">
+            <div class="widget-title">⏳ 倒计时</div>
+            <div id="countdown-container"></div>
+        </div>
+    </aside>
+
+</div>
+
+<!-- ===== 页脚 ===== -->
+<footer class="footer">
+    <div>© 2026 <a href="https://github.com/suzuki01304" style="color:var(--accent);text-decoration:none;">Suzuki</a>. All rights reserved.</div>
+    <div class="run-time" id="footer-run-time"></div>
+    <div style="margin-top:8px;font-size:12px;">
+        <span>❤️ 由 Cloudflare Pages 提供支持</span>
+    </div>
+</footer>
+
+<!-- ===== 脚本 ===== -->
+<script src="js/progress-bar.js"></script>
+<script src="js/title-switcher.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
